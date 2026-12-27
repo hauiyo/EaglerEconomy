@@ -1,0 +1,19 @@
+name: EaglerEconomy
+main: me.lolite.economy.EaglerEconomy
+version: 1.0
+commands:
+  shop:
+    description: Browse all purchasable items
+  ah:
+    description: Auction house, /ah sell price
+  sell:
+    description: Sell held items or /sell all
+  money:
+    aliases: [bal, balance]
+  pay:
+    description: Pay a player
+  baltop:
+    aliases: [balancetop]
+permissions:
+  eaglereconomy.admin:
+    default: op

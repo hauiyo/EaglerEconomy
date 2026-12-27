@@ -1,0 +1,15 @@
+starting-balance: 1000.0
+# Automatically list all valid 1.12 materials and their legacy data variants.
+# Override the generated price for any material here.
+buy-price-default: 100.0
+sell-price-ratio: 0.5
+prices:
+  DIAMOND: 500.0
+  EMERALD: 350.0
+  DIRT: 2.0
+  STONE: 5.0
+  COBBLESTONE: 3.0
+  LOG: 15.0
+  IRON_INGOT: 75.0
+  GOLD_INGOT: 110.0
+  BREAD: 20.0
